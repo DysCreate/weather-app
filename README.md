@@ -2,6 +2,8 @@
 
 A simple React app scaffolded with Create React App. The source lives under [reactapp1](reactapp1/).
 
+You can view the hosted project here - https://know-your-weather-react.netlify.app/
+
 ## Quick start
 
 - Requirements: Node.js LTS and npm
