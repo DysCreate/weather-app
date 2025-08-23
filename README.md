@@ -1,70 +1,63 @@
-# Getting Started with Create React App
+# Weather App (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple React app scaffolded with Create React App. The source lives under [reactapp1](reactapp1/).
 
-## Available Scripts
+## Quick start
 
-In the project directory, you can run:
+- Requirements: Node.js LTS and npm
+- Install and run:
+  ```sh
+  cd reactapp1
+  npm install
+  npm start
+  ```
+- Open http://localhost:3000
 
-### `npm start`
+## Scripts
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Defined in [reactapp1/package.json](reactapp1/package.json):
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Start dev server: `npm start`
+- Run tests: `npm test`
+- Build for production: `npm run build`
+- Eject configuration: `npm run eject` (one‑way)
 
-### `npm test`
+## Project structure
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Key files:
 
-### `npm run build`
+- App entry: [reactapp1/src/index.js](reactapp1/src/index.js)
+- Root component: [reactapp1/src/App.js](reactapp1/src/App.js) with styles in [reactapp1/src/App.css](reactapp1/src/App.css)
+- Global styles: [reactapp1/src/index.css](reactapp1/src/index.css)
+- HTML template: [reactapp1/public/index.html](reactapp1/public/index.html)
+- Tests: [reactapp1/src/App.test.js](reactapp1/src/App.test.js), test setup [reactapp1/src/setupTests.js](reactapp1/src/setupTests.js)
+- Web vitals reporting: [reactapp1/src/reportWebVitals.js](reactapp1/src/reportWebVitals.js)
+- Production build output: [reactapp1/build/](reactapp1/build/)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Testing
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Run in watch mode:
+  ```sh
+  cd reactapp1
+  npm test
+  ```
+- Uses Jest and Testing Library (see [reactapp1/src/setupTests.js](reactapp1/src/setupTests.js)).
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Build
 
-### `npm run eject`
+- Create an optimized production build:
+  ```sh
+  cd reactapp1
+  npm run build
+  ```
+- Outputs static assets to [reactapp1/build](reactapp1/build).
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Environment
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Browser support configured via `browserslist` in [reactapp1/package.json](reactapp1/package.json).
+- Optional `.env` files (not committed) can be used for configuration.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Notes
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Customize the UI by editing [reactapp1/src/App.js](reactapp1/src/App.js) and related components under `reactapp1/src/`.
+- Static assets in `reactapp1/public/` are served
